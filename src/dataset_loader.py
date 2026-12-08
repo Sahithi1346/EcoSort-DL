@@ -26,6 +26,7 @@ def get_transforms() -> Dict[str, transforms.Compose]:
     Augmentation is strictly restricted to training images.
     """
     train_transform = transforms.Compose([
+        transforms.Resize((224, 224)),
         transforms.RandomHorizontalFlip(p=0.5),
         transforms.RandomRotation(degrees=15),
         transforms.ColorJitter(brightness=0.12, contrast=0.12, saturation=0.12),
@@ -35,6 +36,7 @@ def get_transforms() -> Dict[str, transforms.Compose]:
     ])
 
     eval_transform = transforms.Compose([
+        transforms.Resize((224, 224)),
         transforms.ToTensor(),
         transforms.Normalize(mean=IMAGENET_MEAN, std=IMAGENET_STD),
     ])

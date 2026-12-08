@@ -12,340 +12,340 @@
     "models": {
         "custom_cnn": {
             "model_name": "custom_cnn",
-            "test_samples": 600,
-            "accuracy": 33.17,
-            "precision_macro": 36.55,
-            "precision_weighted": 36.55,
-            "recall_macro": 33.17,
-            "recall_weighted": 33.17,
-            "f1_macro": 28.05,
-            "f1_weighted": 28.05,
-            "inference_time_ms": 18.52,
+            "test_samples": 300,
+            "accuracy": 40.33,
+            "precision_macro": 40.35,
+            "precision_weighted": 40.35,
+            "recall_macro": 40.33,
+            "recall_weighted": 40.33,
+            "f1_macro": 39.42,
+            "f1_weighted": 39.42,
+            "inference_time_ms": 247.96,
             "confusion_matrix": [
                 [
-                    74,
-                    18,
-                    5,
-                    1,
-                    0,
-                    2
-                ],
-                [
-                    16,
-                    64,
-                    5,
-                    0,
-                    9,
-                    6
-                ],
-                [
-                    12,
-                    42,
-                    28,
-                    1,
-                    12,
-                    5
-                ],
-                [
-                    16,
-                    50,
-                    23,
+                    35,
                     3,
-                    6,
+                    4,
+                    3,
+                    3,
                     2
                 ],
                 [
-                    14,
-                    37,
-                    31,
+                    8,
+                    25,
+                    1,
+                    2,
+                    7,
+                    7
+                ],
+                [
                     0,
-                    14,
+                    11,
+                    17,
+                    10,
+                    10,
+                    2
+                ],
+                [
+                    7,
+                    13,
+                    7,
+                    13,
+                    6,
                     4
                 ],
                 [
-                    40,
-                    16,
+                    2,
                     14,
-                    1,
+                    3,
+                    3,
+                    20,
+                    8
+                ],
+                [
+                    8,
+                    9,
+                    2,
+                    7,
                     13,
-                    16
+                    11
                 ]
             ],
             "classification_report": {
                 "cardboard": {
-                    "precision": 0.43023255813953487,
-                    "recall": 0.74,
-                    "f1-score": 0.5441176470588235,
-                    "support": 100.0
+                    "precision": 0.5833333333333334,
+                    "recall": 0.7,
+                    "f1-score": 0.6363636363636364,
+                    "support": 50.0
                 },
                 "glass": {
-                    "precision": 0.28193832599118945,
-                    "recall": 0.64,
-                    "f1-score": 0.39143730886850153,
-                    "support": 100.0
+                    "precision": 0.3333333333333333,
+                    "recall": 0.5,
+                    "f1-score": 0.4,
+                    "support": 50.0
                 },
                 "metal": {
-                    "precision": 0.2641509433962264,
-                    "recall": 0.28,
-                    "f1-score": 0.27184466019417475,
-                    "support": 100.0
+                    "precision": 0.5,
+                    "recall": 0.34,
+                    "f1-score": 0.40476190476190477,
+                    "support": 50.0
                 },
                 "paper": {
-                    "precision": 0.5,
-                    "recall": 0.03,
-                    "f1-score": 0.05660377358490566,
-                    "support": 100.0
+                    "precision": 0.34210526315789475,
+                    "recall": 0.26,
+                    "f1-score": 0.29545454545454547,
+                    "support": 50.0
                 },
                 "plastic": {
-                    "precision": 0.25925925925925924,
-                    "recall": 0.14,
-                    "f1-score": 0.18181818181818182,
-                    "support": 100.0
+                    "precision": 0.3389830508474576,
+                    "recall": 0.4,
+                    "f1-score": 0.3669724770642202,
+                    "support": 50.0
                 },
                 "trash": {
-                    "precision": 0.45714285714285713,
-                    "recall": 0.16,
-                    "f1-score": 0.23703703703703705,
-                    "support": 100.0
+                    "precision": 0.3235294117647059,
+                    "recall": 0.22,
+                    "f1-score": 0.2619047619047619,
+                    "support": 50.0
                 },
-                "accuracy": 0.33166666666666667,
+                "accuracy": 0.4033333333333333,
                 "macro avg": {
-                    "precision": 0.3654539906548446,
-                    "recall": 0.33166666666666667,
-                    "f1-score": 0.2804764347602707,
-                    "support": 600.0
+                    "precision": 0.4035473987394542,
+                    "recall": 0.4033333333333334,
+                    "f1-score": 0.39424288759151144,
+                    "support": 300.0
                 },
                 "weighted avg": {
-                    "precision": 0.3654539906548446,
-                    "recall": 0.33166666666666667,
-                    "f1-score": 0.2804764347602707,
-                    "support": 600.0
+                    "precision": 0.40354739873945417,
+                    "recall": 0.4033333333333333,
+                    "f1-score": 0.3942428875915115,
+                    "support": 300.0
                 }
             }
         },
         "resnet18": {
             "model_name": "resnet18",
-            "test_samples": 600,
+            "test_samples": 300,
             "accuracy": 71.0,
-            "precision_macro": 74.1,
-            "precision_weighted": 74.1,
+            "precision_macro": 71.01,
+            "precision_weighted": 71.01,
             "recall_macro": 71.0,
             "recall_weighted": 71.0,
-            "f1_macro": 71.63,
-            "f1_weighted": 71.63,
-            "inference_time_ms": 17.95,
+            "f1_macro": 70.32,
+            "f1_weighted": 70.32,
+            "inference_time_ms": 230.81,
             "confusion_matrix": [
                 [
-                    84,
-                    0,
-                    0,
-                    13,
+                    43,
                     1,
+                    2,
+                    2,
+                    0,
                     2
                 ],
                 [
-                    1,
-                    73,
-                    6,
                     0,
-                    17,
+                    40,
+                    7,
+                    1,
+                    1,
+                    1
+                ],
+                [
+                    1,
+                    3,
+                    40,
+                    2,
+                    1,
                     3
                 ],
                 [
-                    2,
-                    6,
-                    70,
+                    8,
+                    1,
+                    1,
+                    36,
+                    1,
+                    3
+                ],
+                [
                     5,
-                    13,
+                    10,
+                    4,
+                    4,
+                    23,
                     4
                 ],
                 [
+                    1,
+                    3,
+                    5,
+                    3,
                     7,
-                    1,
-                    5,
-                    53,
-                    29,
-                    5
-                ],
-                [
-                    2,
-                    5,
-                    5,
-                    8,
-                    78,
-                    2
-                ],
-                [
-                    1,
-                    1,
-                    1,
-                    4,
-                    25,
-                    68
+                    31
                 ]
             ],
             "classification_report": {
                 "cardboard": {
-                    "precision": 0.865979381443299,
-                    "recall": 0.84,
-                    "f1-score": 0.8527918781725888,
-                    "support": 100.0
+                    "precision": 0.7413793103448276,
+                    "recall": 0.86,
+                    "f1-score": 0.7962962962962963,
+                    "support": 50.0
                 },
                 "glass": {
-                    "precision": 0.8488372093023255,
-                    "recall": 0.73,
-                    "f1-score": 0.7849462365591398,
-                    "support": 100.0
+                    "precision": 0.6896551724137931,
+                    "recall": 0.8,
+                    "f1-score": 0.7407407407407407,
+                    "support": 50.0
                 },
                 "metal": {
-                    "precision": 0.8045977011494253,
-                    "recall": 0.7,
-                    "f1-score": 0.7486631016042781,
-                    "support": 100.0
+                    "precision": 0.6779661016949152,
+                    "recall": 0.8,
+                    "f1-score": 0.7339449541284404,
+                    "support": 50.0
                 },
                 "paper": {
-                    "precision": 0.6385542168674698,
-                    "recall": 0.53,
-                    "f1-score": 0.5792349726775956,
-                    "support": 100.0
+                    "precision": 0.75,
+                    "recall": 0.72,
+                    "f1-score": 0.7346938775510204,
+                    "support": 50.0
                 },
                 "plastic": {
-                    "precision": 0.4785276073619632,
-                    "recall": 0.78,
-                    "f1-score": 0.5931558935361216,
-                    "support": 100.0
+                    "precision": 0.696969696969697,
+                    "recall": 0.46,
+                    "f1-score": 0.5542168674698795,
+                    "support": 50.0
                 },
                 "trash": {
-                    "precision": 0.8095238095238095,
-                    "recall": 0.68,
-                    "f1-score": 0.7391304347826086,
-                    "support": 100.0
+                    "precision": 0.7045454545454546,
+                    "recall": 0.62,
+                    "f1-score": 0.6595744680851063,
+                    "support": 50.0
                 },
                 "accuracy": 0.71,
                 "macro avg": {
-                    "precision": 0.741003320941382,
+                    "precision": 0.7100859559947814,
                     "recall": 0.71,
-                    "f1-score": 0.7163204195553887,
-                    "support": 600.0
+                    "f1-score": 0.7032445340452472,
+                    "support": 300.0
                 },
                 "weighted avg": {
-                    "precision": 0.7410033209413821,
+                    "precision": 0.7100859559947812,
                     "recall": 0.71,
-                    "f1-score": 0.7163204195553887,
-                    "support": 600.0
+                    "f1-score": 0.7032445340452473,
+                    "support": 300.0
                 }
             }
         },
         "densenet121": {
             "model_name": "densenet121",
-            "test_samples": 600,
-            "accuracy": 72.67,
-            "precision_macro": 74.43,
-            "precision_weighted": 74.43,
-            "recall_macro": 72.67,
-            "recall_weighted": 72.67,
-            "f1_macro": 72.97,
-            "f1_weighted": 72.97,
-            "inference_time_ms": 47.62,
+            "test_samples": 300,
+            "accuracy": 79.0,
+            "precision_macro": 79.18,
+            "precision_weighted": 79.18,
+            "recall_macro": 79.0,
+            "recall_weighted": 79.0,
+            "f1_macro": 79.0,
+            "f1_weighted": 79.0,
+            "inference_time_ms": 455.49,
             "confusion_matrix": [
                 [
-                    89,
+                    40,
                     0,
-                    0,
-                    7,
                     3,
-                    1
-                ],
-                [
-                    1,
-                    76,
-                    7,
-                    1,
-                    11,
-                    4
-                ],
-                [
-                    1,
-                    3,
-                    70,
-                    4,
-                    18,
-                    4
-                ],
-                [
-                    14,
-                    0,
-                    6,
-                    56,
-                    21,
+                    2,
+                    2,
                     3
                 ],
                 [
-                    3,
-                    9,
-                    6,
+                    0,
+                    42,
+                    2,
+                    0,
                     5,
-                    70,
-                    7
+                    1
+                ],
+                [
+                    0,
+                    2,
+                    44,
+                    0,
+                    2,
+                    2
+                ],
+                [
+                    3,
+                    2,
+                    4,
+                    38,
+                    1,
+                    2
+                ],
+                [
+                    2,
+                    5,
+                    0,
+                    1,
+                    37,
+                    5
                 ],
                 [
                     2,
                     1,
                     1,
                     4,
-                    17,
-                    75
+                    6,
+                    36
                 ]
             ],
             "classification_report": {
                 "cardboard": {
-                    "precision": 0.8090909090909091,
-                    "recall": 0.89,
-                    "f1-score": 0.8476190476190476,
-                    "support": 100.0
+                    "precision": 0.851063829787234,
+                    "recall": 0.8,
+                    "f1-score": 0.8247422680412371,
+                    "support": 50.0
                 },
                 "glass": {
-                    "precision": 0.8539325842696629,
-                    "recall": 0.76,
-                    "f1-score": 0.8042328042328042,
-                    "support": 100.0
+                    "precision": 0.8076923076923077,
+                    "recall": 0.84,
+                    "f1-score": 0.8235294117647058,
+                    "support": 50.0
                 },
                 "metal": {
-                    "precision": 0.7777777777777778,
-                    "recall": 0.7,
-                    "f1-score": 0.7368421052631579,
-                    "support": 100.0
+                    "precision": 0.8148148148148148,
+                    "recall": 0.88,
+                    "f1-score": 0.8461538461538461,
+                    "support": 50.0
                 },
                 "paper": {
-                    "precision": 0.7272727272727273,
-                    "recall": 0.56,
-                    "f1-score": 0.632768361581921,
-                    "support": 100.0
+                    "precision": 0.8444444444444444,
+                    "recall": 0.76,
+                    "f1-score": 0.8,
+                    "support": 50.0
                 },
                 "plastic": {
-                    "precision": 0.5,
-                    "recall": 0.7,
-                    "f1-score": 0.5833333333333334,
-                    "support": 100.0
+                    "precision": 0.6981132075471698,
+                    "recall": 0.74,
+                    "f1-score": 0.7184466019417476,
+                    "support": 50.0
                 },
                 "trash": {
-                    "precision": 0.7978723404255319,
-                    "recall": 0.75,
-                    "f1-score": 0.7731958762886598,
-                    "support": 100.0
+                    "precision": 0.7346938775510204,
+                    "recall": 0.72,
+                    "f1-score": 0.7272727272727273,
+                    "support": 50.0
                 },
-                "accuracy": 0.7266666666666667,
+                "accuracy": 0.79,
                 "macro avg": {
-                    "precision": 0.7443243898061015,
-                    "recall": 0.7266666666666666,
-                    "f1-score": 0.7296652547198207,
-                    "support": 600.0
+                    "precision": 0.7918037469728318,
+                    "recall": 0.79,
+                    "f1-score": 0.790024142529044,
+                    "support": 300.0
                 },
                 "weighted avg": {
-                    "precision": 0.7443243898061015,
-                    "recall": 0.7266666666666667,
-                    "f1-score": 0.7296652547198206,
-                    "support": 600.0
+                    "precision": 0.7918037469728318,
+                    "recall": 0.79,
+                    "f1-score": 0.790024142529044,
+                    "support": 300.0
                 }
             }
         }

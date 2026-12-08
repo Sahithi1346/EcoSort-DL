@@ -50,3 +50,7 @@ desktop.ini
 *.log
 *.tmp
 *.bak
+
+# ── Node / Frontend ──────────────────────────────────────
+node_modules/
+frontend/node_modules/
